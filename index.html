@@ -3,375 +3,156 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Padmavati Ornaments - Contact</title>
+  <meta name="theme-color" content="#111820">
+  <meta name="description" content="Contact Padmavati Ornaments for elegant silver jewellery and showroom visits.">
+  <title>Padmavati Ornaments | Contact</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --burgundy: #5A1022;
-      --gold: #C6A15B;
-      --ivory: #F8F3E9;
-      --champagne: #E8D9BD;
-    }
-
-    * { box-sizing: border-box; }
-
-    html, body {
-      min-height: 100%;
-      margin: 0;
-    }
-
-    body {
-      background: #FFFFFF;
-      color: #000000;
-      font-family: "Inter", Arial, Helvetica, sans-serif;
-      font-weight: 400;
-    }
-
-    .page {
-      position: relative;
-      width: 100%;
-      min-height: 100vh;
-      padding-bottom: 20px;
-      overflow: hidden;
-      background: #FFFFFF;
-    }
-
-    .header {
-      height: 292px;
-      position: relative;
-      display: flex;
-      justify-content: center;
-      overflow: hidden;
-    }
-
-    .header-logo {
-      position: relative;
-      z-index: 2;
-      width: 490px;
-      height: 230px;
-      margin-top: 26px;
-      background: #FFFFFF;
-      border-radius: 50%;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: flex-start;
-    }
-
-    .header-logo img {
-      width: 100%;
-      height: 100%;
-      object-fit: contain;
-    }
-
-    .header::after {
-      content: "";
-      position: absolute;
-      z-index: 1;
-      left: 50%;
-      bottom: 21px;
-      width: 780px;
-      height: 150px;
-      border-bottom: 6px solid var(--gold);
-      border-radius: 0 0 50% 50%;
-      transform: translateX(-50%);
-    }
-
-    .header::before {
-      content: "";
-      position: absolute;
-      z-index: 1;
-      left: 50%;
-      bottom: 7px;
-      width: 820px;
-      height: 150px;
-      border-bottom: 1px solid #E0D7C6;
-      border-radius: 0 0 50% 50%;
-      transform: translateX(-50%);
-    }
-
-    .content {
-      width: 654px;
-      margin: 35px auto 0;
-    }
-
-    .info-row {
-      display: grid;
-      grid-template-columns: 83px 1px 1fr;
-      column-gap: 28px;
-      align-items: start;
-      min-height: 178px;
-    }
-
-    .info-row + .info-row {
-      border-top: 1px solid var(--champagne);
-    }
-
-    .icon-box {
-      width: 83px;
-      height: 83px;
-      margin-top: 30px;
-      display: grid;
-      place-items: center;
-      border-radius: 24px;
-      background: #FFF9F0;
-      color: var(--burgundy);
-    }
-
-    .icon-box img {
-      width: 100%;
-      height: 100%;
-      object-fit: contain;
-    }
-
-    .divider {
-      width: 1px;
-      height: 81px;
-      margin-top: 27px;
-      background: #BC8A67;
-    }
-
-    .details {
-      padding-top: 18px;
-    }
-
-    .details h2 {
-      margin: 0 0 8px;
-      color: var(--burgundy);
-      font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif;
-      font-size: 27px;
-      line-height: 1.05;
-      font-weight: 600;
-    }
-
-    .details p,
-    .details a {
-      color: #000000;
-      font-size: 18px;
-      line-height: 1.34;
-    }
-
-    .details p {
-      margin: 0;
-      max-width: 470px;
-    }
-
-    .details a {
-      display: block;
-      text-decoration: none;
-    }
-
-    .contact-row {
-      min-height: 200px;
-    }
-
-    .contact-row .icon-box {
-      margin-top: 17px;
-    }
-
-    .contact-row .divider {
-      height: 81px;
-      margin-top: 14px;
-    }
-
-    .contact-row .details {
-      padding-top: 16px;
-    }
-
-    .phone-link {
-      margin: 3px 0 9px;
-    }
-
-    .social {
-      position: relative;
-      z-index: 3;
-      height: 178px;
-      border-top: 1px solid var(--champagne);
-      text-align: center;
-    }
-
-    .social h2 {
-      margin: 27px 0 20px;
-      color: var(--burgundy);
-      font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif;
-      font-size: 27px;
-      line-height: 1;
-      font-weight: 600;
-    }
-
-    button,
-    .button {
-      font-family: "Inter", Arial, Helvetica, sans-serif;
-      font-weight: 500;
-    }
-
-    .social-links {
-      display: flex;
-      justify-content: center;
-      gap: 34px;
-    }
-
-    .social-link {
-      width: 55px;
-      height: 55px;
-      display: grid;
-      place-items: center;
-      border: 0;
-      border-radius: 50%;
-      background: transparent;
-    }
-
-    .social-link img {
-      width: 100%;
-      height: 100%;
-      object-fit: contain;
-    }
-
-    .footer {
-      position: relative;
-      z-index: 1;
-      width: min(820px, 100%);
-      height: 100px;
-      margin: 0 auto;
-      border-top: 6px solid var(--gold);
-      border-radius: 50% 50% 0 0;
-    }
-
-    .footer::before {
-      content: "";
-      position: absolute;
-      left: 20px;
-      top: 24px;
-      width: 780px;
-      height: 130px;
-      border-top: 1px solid #E0D7C6;
-      border-radius: 50% 50% 0 0;
-    }
-
-    @media (max-width: 700px) {
-      .header {
-        height: 260px;
-      }
-
-      .header-logo {
-        width: 78vw;
-        height: 210px;
-        margin-top: 20px;
-      }
-
-      .content {
-        width: calc(100% - 40px);
-        margin-top: 20px;
-      }
-
-      .info-row {
-        grid-template-columns: 62px 1px 1fr;
-        column-gap: 14px;
-      }
-
-      .icon-box {
-        width: 62px;
-        height: 62px;
-        border-radius: 18px;
-      }
-
-      .icon-box img {
-        width: 100%;
-        height: 100%;
-      }
-
-      .details h2,
-      .social h2 {
-        font-size: 21px;
-      }
-
-      .details p,
-      .details a {
-        font-size: 13px;
-      }
-
-      .contact-row {
-        min-height: 170px;
-      }
-
-      .social-links {
-        gap: 10px;
-      }
-
-      .social-link {
-        width: 48px;
-        height: 48px;
-      }
-    }
-  </style>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-  <main class="page">
-    <header class="header">
-      <div class="header-logo" aria-label="Padmavati Ornaments">
-        <img src="images/multicolorlogo.png" alt="Padmavati Ornaments">
-      </div>
-    </header>
-
-    <section class="content" aria-label="Contact information">
-      <div class="info-row">
-        <a class="icon-box" href="https://maps.app.goo.gl/p6uLbRxVaCjXFVdF7" target="_blank" rel="noopener noreferrer" aria-label="Open address in Google Maps">
-          <img src="images/address_location.png" alt="">
-        </a>
-        <div class="divider"></div>
-        <div class="details">
-          <h2>Address</h2>
-          <a href="https://maps.app.goo.gl/p6uLbRxVaCjXFVdF7" target="_blank" rel="noopener noreferrer">Mahaveer Chowk, Talandage,<br>Tal: Hatakngale, Dist: Kolhapur, Maharashtra - 416236.</a>
-        </div>
-      </div>
-
-      <div class="info-row">
-        <div class="icon-box" aria-hidden="true">
-          <img src="images/gst_document.png" alt="">
-        </div>
-        <div class="divider"></div>
-        <div class="details">
-          <h2>GST Details</h2>
-          <p>GSTIN: 27ABCDE1234F1Z5<br>IFSC CODE: SBIN0018647<br>Account Number: 00000044010590056</p>
-        </div>
-      </div>
-
-      <div class="info-row contact-row">
-        <div class="icon-box" aria-hidden="true">
-          <img src="images/phone_contact.png" alt="">
-        </div>
-        <div class="divider"></div>
-        <div class="details">
-          <h2>Contact Us</h2>
-          <a class="phone-link" href="tel:+919822058404">Shashikant - +91 98220 58404</a>
-          <a class="phone-link" href="tel:+919922194321">Avinash - +91 99221 94321</a>
-          <a class="phone-link" href="tel:+918208262726">Rohit - +91 82082 62726</a>
-          <a class="phone-link" href="tel:+917558200250">Pratik - +91 75582 00250</a>
-        </div>
-      </div>
-
-      <div class="social">
-        <h2>Follow Us</h2>
-        <div class="social-links">
-          <a class="social-link" href="#" aria-label="Instagram">
-            <img src="images/instagram.png" alt="">
+  <main class="page-shell">
+    <article class="profile-card">
+      <header class="hero">
+        <p class="eyebrow"><span></span>The art of sterling silver<span></span></p>
+        <img class="brand-logo" src="images/brand-logos/padmavati-logo-gold.png" alt="Padmavati Ornaments">
+        <p class="hero-copy">Elegant silver jewellery, thoughtfully crafted for every celebration.</p>
+        <nav class="primary-actions" aria-label="Contact Padmavati Ornaments">
+          <a class="action action-primary" href="tel:+919822058404">
+            <span class="icon-mask icon-phone" aria-hidden="true"></span>
+            Call now
           </a>
-          <a class="social-link" href="#" aria-label="Facebook">
-            <img src="images/facebook.png" alt="">
+          <a class="action action-secondary" href="https://wa.me/919822058404" target="_blank" rel="noopener noreferrer">
+            <span class="icon-mask icon-whatsapp" aria-hidden="true"></span>
+            WhatsApp
           </a>
-          <a class="social-link" href="#" aria-label="YouTube">
-            <img src="images/youtube.png" alt="">
-          </a>
-          <a class="social-link" href="#" aria-label="WhatsApp">
-            <img src="images/whatsapp_social.png" alt="">
-          </a>
-        </div>
-      </div>
-    </section>
+        </nav>
+      </header>
 
-    
+      <div class="content">
+        <section class="section address-card" aria-labelledby="address-title">
+          <div class="section-heading">
+            <span class="section-icon" aria-hidden="true"><span class="icon-mask icon-location"></span></span>
+            <div>
+              <p class="section-kicker">Visit our showroom</p>
+              <h1 id="address-title">Our Address</h1>
+            </div>
+          </div>
+          <p class="address">
+            Mahaveer Chowk, Talandage,<br>
+            Tal: Hatkanagale, Dist: Kolhapur, Maharashtra.
+          </p>
+          <a class="text-link" href="https://maps.app.goo.gl/p6uLbRxVaCjXFVdF7" target="_blank" rel="noopener noreferrer">
+            Get directions
+            <span class="icon-mask icon-arrow" aria-hidden="true"></span>
+          </a>
+        </section>
+
+        <section class="section" aria-labelledby="gst-title">
+          <div class="section-heading">
+            <span class="section-icon" aria-hidden="true"><span class="icon-mask icon-document"></span></span>
+            <div>
+              <p class="section-kicker">Business information</p>
+              <h2 id="gst-title">GST Details</h2>
+            </div>
+          </div>
+          <div class="detail-list" aria-label="Business and bank details">
+            <button class="copy-row" type="button" data-copy="27ABCDE1234F1Z5" data-label="GSTIN">
+              <span>GSTIN</span>
+              <strong>27ABCDE1234F1Z5</strong>
+              <span class="icon-mask icon-copy" aria-hidden="true"></span>
+            </button>
+            <button class="copy-row" type="button" data-copy="SBIN0018647" data-label="IFSC code">
+              <span>IFSC code</span>
+              <strong>SBIN0018647</strong>
+              <span class="icon-mask icon-copy" aria-hidden="true"></span>
+            </button>
+            <button class="copy-row" type="button" data-copy="00000044010590056" data-label="Account number">
+              <span>Account no.</span>
+              <strong>00000044010590056</strong>
+              <span class="icon-mask icon-copy" aria-hidden="true"></span>
+            </button>
+          </div>
+        </section>
+
+        <section class="section contacts-section" aria-labelledby="contacts-title">
+          <div class="section-heading">
+            <span class="section-icon" aria-hidden="true"><span class="icon-mask icon-phone"></span></span>
+            <div>
+              <p class="section-kicker">We’re here to help</p>
+              <h2 id="contacts-title">Contact our team</h2>
+            </div>
+          </div>
+          <div class="contact-list">
+            <a class="contact-person" href="tel:+919822058404">
+              <span class="contact-avatar" aria-hidden="true">S</span>
+              <span class="contact-details">
+                <strong>Shashikant</strong>
+                <small>Jewellery consultant</small>
+              </span>
+              <span class="contact-number">+91 98220 58404</span>
+              <span class="contact-call" aria-hidden="true"><span class="icon-mask icon-phone"></span></span>
+            </a>
+            <a class="contact-person" href="tel:+919922194321">
+              <span class="contact-avatar" aria-hidden="true">A</span>
+              <span class="contact-details">
+                <strong>Avinash</strong>
+                <small>Jewellery consultant</small>
+              </span>
+              <span class="contact-number">+91 99221 94321</span>
+              <span class="contact-call" aria-hidden="true"><span class="icon-mask icon-phone"></span></span>
+            </a>
+            <a class="contact-person" href="tel:+918208262726">
+              <span class="contact-avatar" aria-hidden="true">R</span>
+              <span class="contact-details">
+                <strong>Rohit</strong>
+                <small>Jewellery consultant</small>
+              </span>
+              <span class="contact-number">+91 82082 62726</span>
+              <span class="contact-call" aria-hidden="true"><span class="icon-mask icon-phone"></span></span>
+            </a>
+            <a class="contact-person" href="tel:+917558200250">
+              <span class="contact-avatar" aria-hidden="true">P</span>
+              <span class="contact-details">
+                <strong>Pratik</strong>
+                <small>Jewellery consultant</small>
+              </span>
+              <span class="contact-number">+91 75582 00250</span>
+              <span class="contact-call" aria-hidden="true"><span class="icon-mask icon-phone"></span></span>
+            </a>
+          </div>
+        </section>
+
+        <section class="social-section" aria-labelledby="social-title">
+          <p class="section-kicker">Stay connected</p>
+          <h2 id="social-title">Follow our journey</h2>
+          <nav class="social-links" aria-label="Social media">
+            <a href="https://www.instagram.com/padmavati.ornaments/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+              <img src="images/brand-icons/instagram.svg" alt="">
+            </a>
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+              <img src="images/brand-icons/facebook.svg" alt="">
+            </a>
+            <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+              <img src="images/brand-icons/youtube.svg" alt="">
+            </a>
+            <a href="https://wa.me/919822058404" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+              <img src="images/brand-icons/whatsapp.svg" alt="">
+            </a>
+          </nav>
+          <p class="handle">@padmavati.ornaments</p>
+        </section>
+      </div>
+
+      <footer class="site-footer">
+        <span>&copy; <span data-current-year></span> Padmavati Ornaments</span>
+        <span aria-hidden="true">•</span>
+        <span>Crafted with care</span>
+      </footer>
+    </article>
   </main>
+  <p class="copy-status" role="status" aria-live="polite"></p>
 </body>
 </html>
