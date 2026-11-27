@@ -70,10 +70,53 @@ button:focus-visible {
 }
 
 .hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
   padding: 33px 24px 25px;
-  background: var(--burgundy);
+  background-color: var(--burgundy);
+  background-image:
+    radial-gradient(ellipse 75% 55% at 50% 24%, rgba(198, 161, 91, 0.16), transparent 72%),
+    radial-gradient(ellipse 55% 45% at 100% 100%, rgba(232, 217, 189, 0.08), transparent 72%),
+    repeating-radial-gradient(ellipse at 100% 0%, transparent 0 30px, rgba(198, 161, 91, 0.13) 31px 32px, transparent 33px 54px);
+  background-position: center, center, top right;
+  background-repeat: no-repeat;
+  background-size: 100% 100%, 100% 100%, 230px 165px;
   color: var(--ivory);
   text-align: center;
+}
+
+.hero::before,
+.hero::after {
+  position: absolute;
+  z-index: 0;
+  border: 1px solid rgba(198, 161, 91, 0.3);
+  border-radius: 50%;
+  box-shadow: 0 0 0 12px rgba(198, 161, 91, 0.035), 0 0 28px rgba(198, 161, 91, 0.14);
+  content: "";
+  pointer-events: none;
+}
+
+.hero::before {
+  top: -190px;
+  right: -138px;
+  width: 330px;
+  height: 270px;
+  transform: rotate(-18deg);
+}
+
+.hero::after {
+  bottom: -180px;
+  left: -188px;
+  width: 350px;
+  height: 240px;
+  border-color: rgba(232, 217, 189, 0.24);
+  transform: rotate(19deg);
+}
+
+.hero > * {
+  position: relative;
+  z-index: 1;
 }
 
 .eyebrow {
