@@ -380,18 +380,12 @@ button:focus-visible {
 .contact-person {
   display: grid;
   min-height: 64px;
-  grid-template-columns: 52px minmax(0, 1fr) max-content 40px;
+  grid-template-columns: 52px minmax(0, 1fr) 40px;
   gap: 10px;
   align-items: center;
   padding: 7px;
   border-radius: 12px;
   color: var(--ink);
-  text-decoration: none;
-  transition: background-color 160ms ease;
-}
-
-.contact-person:hover {
-  background: rgba(232, 217, 189, 0.32);
 }
 
 .contact-avatar {
@@ -429,13 +423,6 @@ button:focus-visible {
   white-space: nowrap;
 }
 
-.contact-number {
-  color: var(--ink);
-  font-size: 12px;
-  font-weight: 500;
-  white-space: nowrap;
-}
-
 .contact-call {
   display: grid;
   width: 40px;
@@ -444,6 +431,13 @@ button:focus-visible {
   border-radius: 50%;
   background: var(--burgundy);
   color: var(--ivory);
+  text-decoration: none;
+  transition: background-color 160ms ease, color 160ms ease;
+}
+
+.contact-call:hover {
+  background: var(--gold);
+  color: var(--burgundy);
 }
 
 .social-section {
@@ -571,7 +565,7 @@ button:focus-visible {
   }
 
   .contact-person {
-    grid-template-columns: 44px minmax(0, 1fr) max-content 36px;
+    grid-template-columns: 44px minmax(0, 1fr) 36px;
     gap: 7px;
     padding: 6px 4px;
   }
@@ -580,10 +574,6 @@ button:focus-visible {
     width: 44px;
     height: 44px;
     font-size: 20px;
-  }
-
-  .contact-number {
-    font-size: 11px;
   }
 
   .contact-call {
