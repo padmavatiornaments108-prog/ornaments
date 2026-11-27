@@ -1,14 +1,17 @@
 :root {
   color-scheme: light;
-  --night: #111820;
-  --slate: #334155;
-  --slate-deep: #101820;
-  --ink: #1F2933;
-  --muted: #77869A;
-  --gold: #D7B35C;
-  --card: #F7F8FA;
-  --tile: #E9EEF2;
-  --line: #DCE3E9;
+  --burgundy: #5A1022;
+  --gold: #C6A15B;
+  --ivory: #F8F3E9;
+  --champagne: #E8D9BD;
+  --night: var(--ivory);
+  --slate: var(--burgundy);
+  --slate-deep: var(--burgundy);
+  --ink: #171717;
+  --muted: rgba(90, 16, 34, 0.7);
+  --card: #FFFFFF;
+  --tile: var(--ivory);
+  --line: var(--champagne);
   --serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
   --sans: "Inter", Arial, Helvetica, sans-serif;
 }
@@ -54,26 +57,22 @@ button:focus-visible {
   min-height: 100dvh;
   place-items: center;
   padding: 28px 16px;
-  background:
-    radial-gradient(circle at 18% 0, rgba(223, 231, 239, 0.2), transparent 544px),
-    linear-gradient(145deg, #121A23 0%, #293544 55%, #0D131A 100%);
+  background: var(--ivory);
 }
 
 .profile-card {
   width: min(100%, 430px);
   overflow: hidden;
-  border: 1px solid rgba(210, 220, 230, 0.55);
+  border: 1px solid var(--champagne);
   border-radius: 28px;
   background: var(--card);
-  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.42), 0 0 0 1px rgba(255, 255, 255, 0.06);
+  box-shadow: 0 20px 55px rgba(90, 16, 34, 0.12);
 }
 
 .hero {
   padding: 33px 24px 25px;
-  background:
-    radial-gradient(circle at 50% -20%, rgba(226, 233, 240, 0.2), transparent 48%),
-    linear-gradient(150deg, #111923, #293747 58%, #131C26);
-  color: #FFFFFF;
+  background: var(--burgundy);
+  color: var(--ivory);
   text-align: center;
 }
 
@@ -83,7 +82,7 @@ button:focus-visible {
   justify-content: center;
   gap: 12px;
   margin: 0;
-  color: #CBD5DF;
+  color: var(--champagne);
   font-size: 9px;
   font-weight: 700;
   letter-spacing: 0.19em;
@@ -95,7 +94,7 @@ button:focus-visible {
   width: 33px;
   height: 1px;
   flex: 0 0 auto;
-  background: rgba(226, 233, 240, 0.68);
+  background: rgba(198, 161, 91, 0.72);
 }
 
 .brand-logo {
@@ -109,7 +108,7 @@ button:focus-visible {
 .hero-copy {
   max-width: 320px;
   margin: 16px auto 0;
-  color: rgba(255, 255, 255, 0.78);
+  color: rgba(248, 243, 233, 0.82);
   font-family: var(--serif);
   font-size: 17px;
   line-height: 1.35;
@@ -141,8 +140,8 @@ button:focus-visible {
 }
 
 .action-primary {
-  background: #F7F8FA;
-  color: var(--slate-deep);
+  background: var(--ivory);
+  color: var(--burgundy);
 }
 
 .action-primary:hover {
@@ -150,13 +149,13 @@ button:focus-visible {
 }
 
 .action-secondary {
-  border-color: rgba(255, 255, 255, 0.14);
-  background: rgba(255, 255, 255, 0.06);
-  color: #FFFFFF;
+  border-color: rgba(232, 217, 189, 0.42);
+  background: rgba(248, 243, 233, 0.08);
+  color: var(--ivory);
 }
 
 .action-secondary:hover {
-  background: rgba(255, 255, 255, 0.12);
+  background: rgba(248, 243, 233, 0.16);
 }
 
 .icon-mask {
@@ -235,10 +234,10 @@ button:focus-visible {
   height: 62px;
   flex: 0 0 62px;
   place-items: center;
-  border: 1px solid #D7E0E7;
+  border: 1px solid var(--champagne);
   border-radius: 16px;
-  background: linear-gradient(145deg, #FFFFFF, #EEF2F5);
-  color: var(--slate);
+  background: var(--ivory);
+  color: var(--burgundy);
 }
 
 .section-kicker {
@@ -264,7 +263,7 @@ button:focus-visible {
 
 .address {
   margin: 15px 0 12px 54px;
-  color: #514744;
+  color: var(--ink);
   font-size: 12px;
   line-height: 1.65;
 }
@@ -301,18 +300,18 @@ button:focus-visible {
   border: 0;
   border-radius: 10px;
   background: var(--tile);
-  color: #35404B;
+  color: var(--burgundy);
   cursor: pointer;
   text-align: left;
   transition: background-color 160ms ease;
 }
 
 .copy-row:hover {
-  background: #E1E8ED;
+  background: var(--champagne);
 }
 
 .copy-row > span:first-child {
-  color: #6F7D8B;
+  color: var(--muted);
   font-size: 11px;
 }
 
@@ -326,7 +325,7 @@ button:focus-visible {
 .copy-row .icon-mask {
   width: 17px;
   height: 17px;
-  color: #687889;
+  color: var(--gold);
 }
 
 .contact-list {
@@ -349,7 +348,7 @@ button:focus-visible {
 }
 
 .contact-person:hover {
-  background: rgba(233, 238, 242, 0.7);
+  background: rgba(232, 217, 189, 0.32);
 }
 
 .contact-avatar {
@@ -357,10 +356,10 @@ button:focus-visible {
   width: 52px;
   height: 52px;
   place-items: center;
-  border: 1px solid #DFE5EA;
+  border: 1px solid var(--champagne);
   border-radius: 50%;
-  background: linear-gradient(145deg, #FFFFFF, #E5EBF0);
-  color: var(--slate);
+  background: var(--ivory);
+  color: var(--burgundy);
   font-family: var(--serif);
   font-size: 22px;
   font-weight: 600;
@@ -381,14 +380,14 @@ button:focus-visible {
 }
 
 .contact-details small {
-  color: #77818B;
+  color: var(--muted);
   font-size: 10px;
   line-height: 1.35;
   white-space: nowrap;
 }
 
 .contact-number {
-  color: #35404B;
+  color: var(--ink);
   font-size: 12px;
   font-weight: 500;
   white-space: nowrap;
@@ -400,8 +399,8 @@ button:focus-visible {
   height: 40px;
   place-items: center;
   border-radius: 50%;
-  background: var(--slate);
-  color: #FFFFFF;
+  background: var(--burgundy);
+  color: var(--ivory);
 }
 
 .social-section {
@@ -429,29 +428,38 @@ button:focus-visible {
   width: 64px;
   height: 64px;
   place-items: center;
-  border: 1px solid #D1DAE2;
+  border: 1px solid var(--champagne);
   border-radius: 50%;
-  background: #FFFFFF;
-  box-shadow: 0 5px 16px rgba(37, 52, 68, 0.06);
-  color: var(--slate);
+  background: var(--ivory);
+  box-shadow: 0 5px 16px rgba(90, 16, 34, 0.06);
+  color: var(--gold);
   transition: border-color 160ms ease, transform 160ms ease;
 }
 
 .social-links a:hover {
   transform: translateY(-2px);
-  border-color: #9AA9B7;
+  border-color: var(--gold);
 }
 
-.social-links img {
+.social-links .icon-mask {
   display: block;
   width: 23px;
   height: 23px;
-  filter: opacity(0.82);
+}
+
+.icon-social-instagram {
+  -webkit-mask-image: url("images/brand-icons/instagram.svg");
+  mask-image: url("images/brand-icons/instagram.svg");
+}
+
+.icon-social-whatsapp {
+  -webkit-mask-image: url("images/brand-icons/whatsapp.svg");
+  mask-image: url("images/brand-icons/whatsapp.svg");
 }
 
 .handle {
   margin: 15px 0 0;
-  color: #687584;
+  color: var(--muted);
   font-size: 10px;
   letter-spacing: 0.07em;
 }
@@ -463,8 +471,8 @@ button:focus-visible {
   justify-content: center;
   gap: 8px;
   padding: 14px 12px;
-  background: var(--slate-deep);
-  color: rgba(255, 255, 255, 0.68);
+  background: var(--burgundy);
+  color: rgba(248, 243, 233, 0.82);
   font-size: 9px;
   font-weight: 600;
   letter-spacing: 0.09em;
@@ -487,8 +495,8 @@ button:focus-visible {
   margin: 0 auto;
   padding: 10px 15px;
   border-radius: 999px;
-  background: var(--slate);
-  color: #FFFFFF;
+  background: var(--burgundy);
+  color: var(--ivory);
   font-size: 12px;
   opacity: 0;
   pointer-events: none;
