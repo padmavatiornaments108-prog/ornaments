@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#5A1022">
-  <meta name="description" content="Contact Padmavati Ornaments for elegant silver jewellery and showroom visits.">
-  <title>Padmavati Ornaments | Contact</title>
+  <meta name="description" content="Explore the Padmavati Ornaments silver collection and visit our showroom.">
+  <title>Padmavati Ornaments | The Silver Edit</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -17,7 +17,7 @@
     <article class="profile-card">
       <header class="hero">
         <p class="eyebrow"><span></span>The art of sterling silver<span></span></p>
-        <img class="brand-logo" src="images/brand-logos/padmavati-logo-multicolor.png" alt="Padmavati Ornaments">
+        <img class="brand-logo" src="images/brand-logos/padmavati-logo-gold.png" alt="Padmavati Ornaments">
         <p class="hero-copy">Elegant silver jewellery, thoughtfully crafted for every celebration.</p>
         <nav class="primary-actions" aria-label="Contact Padmavati Ornaments">
           <a class="action action-primary" href="tel:+919822058404">
@@ -31,13 +31,47 @@
         </nav>
       </header>
 
+      <section class="gallery-section" aria-labelledby="gallery-title">
+        <div class="gallery-heading">
+          <div>
+            <p class="gallery-kicker">Our signature pieces</p>
+            <h1 id="gallery-title">The silver edit</h1>
+          </div>
+          <span class="gallery-count" aria-label="3 featured products">01 — 03</span>
+        </div>
+        <div class="gallery-grid">
+          <button class="product-card product-card-featured" type="button"
+            data-product-title="Silver Elephant on Ornate Oval Base"
+            data-product-image="images/Products/Silver%20Elephant%20on%20Ornate%20Oval%20Base.png">
+            <img src="images/Products/Silver%20Elephant%20on%20Ornate%20Oval%20Base.png" alt="Silver Elephant on Ornate Oval Base" loading="lazy">
+            <span class="product-caption"><span>Silver collection</span><strong>Silver Elephant on Ornate Oval Base</strong></span>
+          </button>
+          <button class="product-card" type="button"
+            data-product-title="Silver Ganesha and Lakshmi Idols"
+            data-product-image="images/Products/Silver%20Ganesha%20and%20Lakshmi%20Idols.png">
+            <img src="images/Products/Silver%20Ganesha%20and%20Lakshmi%20Idols.png" alt="Silver Ganesha and Lakshmi Idols" loading="lazy">
+            <span class="product-caption"><span>Devotional collection</span><strong>Silver Ganesha and Lakshmi Idols</strong></span>
+          </button>
+          <button class="product-card" type="button"
+            data-product-title="Ornate Silver Religious Stand on Burgundy Velvet"
+            data-product-image="images/Products/Ornate%20Silver%20Religious%20Stand%20on%20Burgundy%20Velvet.png">
+            <img src="images/Products/Ornate%20Silver%20Religious%20Stand%20on%20Burgundy%20Velvet.png" alt="Ornate Silver Religious Stand on Burgundy Velvet" loading="lazy">
+            <span class="product-caption"><span>Heritage collection</span><strong>Ornate Silver Religious Stand</strong></span>
+          </button>
+        </div>
+        <a class="gallery-more" href="gallery.html">
+          Explore Our Collection
+          <span class="icon-mask icon-arrow" aria-hidden="true"></span>
+        </a>
+      </section>
+
       <div class="content">
         <section class="section address-card" aria-labelledby="address-title">
           <div class="section-heading">
             <span class="section-icon" aria-hidden="true"><span class="icon-mask icon-location"></span></span>
             <div>
               <p class="section-kicker">Visit our showroom</p>
-              <h1 id="address-title">Our Address</h1>
+              <h2 id="address-title">Our Address</h2>
             </div>
           </div>
           <p class="address">
@@ -155,6 +189,28 @@
       </footer>
     </article>
   </main>
+  <dialog class="product-dialog" aria-labelledby="product-dialog-title">
+    <button class="dialog-close" type="button" aria-label="Close product details">
+      <span class="icon-mask icon-dialog-close" aria-hidden="true"></span>
+    </button>
+    <div class="dialog-viewer" aria-label="Product image viewer">
+      <button class="dialog-navigation dialog-previous" type="button" aria-label="Previous product">
+        <span class="icon-mask icon-arrow-left" aria-hidden="true"></span>
+      </button>
+      <img class="dialog-product-image" alt="">
+      <button class="dialog-navigation dialog-next" type="button" aria-label="Next product">
+        <span class="icon-mask icon-arrow-right" aria-hidden="true"></span>
+      </button>
+    </div>
+    <div class="dialog-caption">
+      <div>
+        <p class="gallery-kicker">Padmavati Ornaments</p>
+        <h2 id="product-dialog-title" aria-live="polite" aria-atomic="true"></h2>
+      </div>
+      <span class="dialog-counter" aria-live="polite" aria-atomic="true"></span>
+    </div>
+    <p class="dialog-hint">Swipe, drag, or scroll to browse</p>
+  </dialog>
   <p class="copy-status" role="status" aria-live="polite"></p>
 </body>
 </html>
