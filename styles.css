@@ -332,6 +332,21 @@ button:focus-visible {
   -webkit-tap-highlight-color: transparent;
 }
 
+.home-page .product-card::before {
+  position: absolute;
+  z-index: 2;
+  inset: 0;
+  transform: translateX(-120%);
+  background: linear-gradient(110deg, transparent 35%, rgba(255, 247, 225, 0.3) 50%, transparent 65%);
+  content: "";
+  pointer-events: none;
+}
+
+.home-page .product-card.is-visible::before {
+  transform: translateX(120%);
+  transition: transform 900ms ease 160ms;
+}
+
 .product-card-featured {
   grid-row: span 2;
 }
@@ -360,7 +375,7 @@ button:focus-visible {
 
 .product-caption {
   position: absolute;
-  z-index: 2;
+  z-index: 3;
   right: 12px;
   bottom: 11px;
   left: 12px;
@@ -875,6 +890,20 @@ button:focus-visible {
   text-transform: uppercase;
 }
 
+.home-page.has-scroll-reveal .scroll-reveal {
+  transform: translate3d(0, 24px, 0) scale(0.985);
+  opacity: 0;
+  transition:
+    opacity 650ms cubic-bezier(0.2, 0.7, 0.2, 1),
+    transform 650ms cubic-bezier(0.2, 0.7, 0.2, 1);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+
+.home-page.has-scroll-reveal .scroll-reveal.is-visible {
+  transform: translate3d(0, 0, 0) scale(1);
+  opacity: 1;
+}
+
 .site-footer {
   padding: 19px 16px;
   border-top: 1px solid #e3d8c6;
@@ -986,5 +1015,11 @@ button:focus-visible {
   *::after {
     scroll-behavior: auto !important;
     transition-duration: 0.01ms !important;
+  }
+
+  .home-page.has-scroll-reveal .scroll-reveal {
+    transform: none;
+    opacity: 1;
+    transition: none;
   }
 }

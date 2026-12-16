@@ -4,6 +4,30 @@ if (currentYear) {
   currentYear.textContent = new Date().getFullYear();
 }
 
+const homeRevealTargets = document.querySelectorAll(
+  ".home-page .gallery-heading, .home-page .product-card, .home-page .gallery-more, .home-page .content > .section, .home-page .social-section, .home-page .site-footer"
+);
+
+if (homeRevealTargets.length && "IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  document.body.classList.add("has-scroll-reveal");
+
+  const revealObserver = new IntersectionObserver((entries, observer) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("is-visible");
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.14, rootMargin: "0px 0px -24px 0px" });
+
+  homeRevealTargets.forEach((element, index) => {
+    element.classList.add("scroll-reveal");
+    const delay = element.classList.contains("product-card") ? index % 4 * 85 : index % 3 * 55;
+    element.style.setProperty("--reveal-delay", `${delay}ms`);
+    revealObserver.observe(element);
+  });
+}
+
 const productDialog = document.querySelector(".product-dialog");
 const dialogProductImage = document.querySelector(".dialog-product-image");
 const dialogProductTitle = document.querySelector("#product-dialog-title");
